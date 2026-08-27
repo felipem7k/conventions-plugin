@@ -1,0 +1,15 @@
+{
+  "name": "conventions",
+  "version": "0.1.0",
+  "description": "Personal code conventions — formatting style, naming, and code quality principles (DRY, comments, typing). Skills that apply automatically when writing or editing any code, in any language and project.",
+  "keywords": [
+    "code-style",
+    "naming-conventions",
+    "git-conventions",
+    "clean-code",
+    "conventions",
+    "project-structure",
+    "typescript",
+    "lua"
+  ]
+}
