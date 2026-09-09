@@ -1,7 +1,7 @@
 {
   "name": "conventions",
-  "version": "0.1.0",
-  "description": "Personal code conventions — formatting style, naming, and code quality principles (DRY, comments, typing). Skills that apply automatically when writing or editing any code, in any language and project.",
+  "version": "0.2.0",
+  "description": "Personal code conventions — formatting style, naming, and code quality principles (DRY, comments, typing). Skills that apply automatically when writing or editing any code, in any language and project, plus hooks that enforce the rules a script can check on its own: commit message format, code formatting, and project scaffolding.",
   "keywords": [
     "code-style",
     "naming-conventions",
